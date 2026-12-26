@@ -1,7 +1,7 @@
 ---
 title: "Wavefronts at Scale: Parallel Local Sequence Alignment with OpenMP, MPI and CUDA"
 subtitle: "Advances in Computer Programming Term Project"
-student: Eda Selmani
+author: Eda Selmani
 ---
 
 # 1. Problem and setup
