@@ -80,4 +80,4 @@ scripts: the tests and the report builder
 
 logs: the raw results of all runs
 
-report: the plots and the text template that the report builder uses. The finished report is sent by email.
+report: the plots and the text template that the report builder uses.
