@@ -71,6 +71,20 @@ Every alignment program prints the best score, its position, the checksum and th
 The results are saved in the logs folder. To build the report from them (needs Python with matplotlib and numpy, pandoc and LibreOffice):
 
     python3 scripts/make_report.py
+    
+## How to run the CUDA part on Google Colab
+
+Step 1: Download this repository with Code, Download ZIP. If your computer unpacks it, compress the folder again.
+
+Step 2: Open https://colab.research.google.com/github/eda0624/acp-wavefront/blob/main/colab_gpu.ipynb
+
+Step 3: Choose Runtime, Change runtime type, T4 GPU.
+
+Step 4: Run the first cell and choose the ZIP file. It must show "Tesla T4".
+
+Step 5: Run the second cell. It builds and tests everything. The last line must say "checks: 396 wrong: 0".
+
+Step 6 (optional): Run the third cell to repeat the GPU measurements and the fourth cell to download the new logs.
 
 ## Folders
 
