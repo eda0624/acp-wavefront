@@ -1,0 +1,5 @@
+date: Fri Dec 25 06:18:50 PM UTC 2026
+gpu: Tesla T4, 15360 MiB, 580.82.07
+nvcc: Cuda compilation tools, release 13.0, V13.0.88
+flags: -O3
+host: Intel(R) Xeon(R) CPU @ 2.00GHz

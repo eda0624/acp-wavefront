@@ -1,0 +1,60 @@
+prog=naive N=10000 M=10000 run=1 | best=66 i=5479 j=6784 checksum=370795187 time=0.053893
+prog=naive N=10000 M=10000 run=2 | best=66 i=5479 j=6784 checksum=370795187 time=0.054643
+prog=naive N=10000 M=10000 run=3 | best=66 i=5479 j=6784 checksum=370795187 time=0.051365
+prog=naive N=10000 M=10000 run=4 | best=66 i=5479 j=6784 checksum=370795187 time=0.052565
+prog=naive N=10000 M=10000 run=5 | best=66 i=5479 j=6784 checksum=370795187 time=0.054764
+prog=naive N=40000 M=40000 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=0.209647
+prog=naive N=40000 M=40000 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=0.211922
+prog=naive N=40000 M=40000 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=0.211306
+prog=naive N=40000 M=40000 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=0.212247
+prog=naive N=40000 M=40000 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=0.208907
+prog=naive N=100000 M=100000 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.785976
+prog=naive N=100000 M=100000 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.845704
+prog=naive N=100000 M=100000 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.847462
+prog=naive N=100000 M=100000 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.759934
+prog=naive N=100000 M=100000 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.741252
+prog=tiled N=100000 M=100000 T=32 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.376964
+prog=tiled N=100000 M=100000 T=32 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.376486
+prog=tiled N=100000 M=100000 T=32 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.376743
+prog=tiled N=100000 M=100000 T=32 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.376619
+prog=tiled N=100000 M=100000 T=32 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.376449
+prog=tiled N=100000 M=100000 T=64 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.259043
+prog=tiled N=100000 M=100000 T=64 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.260612
+prog=tiled N=100000 M=100000 T=64 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.259291
+prog=tiled N=100000 M=100000 T=64 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.260301
+prog=tiled N=100000 M=100000 T=64 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.260263
+prog=tiled N=100000 M=100000 T=128 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.225553
+prog=tiled N=100000 M=100000 T=128 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.225338
+prog=tiled N=100000 M=100000 T=128 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.226449
+prog=tiled N=100000 M=100000 T=128 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.225835
+prog=tiled N=100000 M=100000 T=128 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.225960
+prog=tiled N=100000 M=100000 T=256 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.215832
+prog=tiled N=100000 M=100000 T=256 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.216689
+prog=tiled N=100000 M=100000 T=256 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.216635
+prog=tiled N=100000 M=100000 T=256 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.216395
+prog=tiled N=100000 M=100000 T=256 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.216533
+prog=tiled N=100000 M=100000 T=512 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.222657
+prog=tiled N=100000 M=100000 T=512 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.222463
+prog=tiled N=100000 M=100000 T=512 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.221845
+prog=tiled N=100000 M=100000 T=512 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.222737
+prog=tiled N=100000 M=100000 T=512 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.222311
+prog=opt N=100000 M=100000 T=128 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.132668
+prog=opt N=100000 M=100000 T=128 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.132590
+prog=opt N=100000 M=100000 T=128 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.132388
+prog=opt N=100000 M=100000 T=128 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.132993
+prog=opt N=100000 M=100000 T=128 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.133054
+prog=opt N=100000 M=100000 T=256 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.129927
+prog=opt N=100000 M=100000 T=256 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.129524
+prog=opt N=100000 M=100000 T=256 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.129577
+prog=opt N=100000 M=100000 T=256 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.129499
+prog=opt N=100000 M=100000 T=256 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.129495
+prog=opt N=100000 M=100000 T=512 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.170548
+prog=opt N=100000 M=100000 T=512 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.170480
+prog=opt N=100000 M=100000 T=512 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.170490
+prog=opt N=100000 M=100000 T=512 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.170523
+prog=opt N=100000 M=100000 T=512 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.170940
+prog=opt N=100000 M=100000 T=1024 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=0.304650
+prog=opt N=100000 M=100000 T=1024 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=0.304890
+prog=opt N=100000 M=100000 T=1024 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=0.305226
+prog=opt N=100000 M=100000 T=1024 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=0.304929
+prog=opt N=100000 M=100000 T=1024 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=0.305107

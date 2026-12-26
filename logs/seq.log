@@ -1,0 +1,10 @@
+prog=seq N=40000 M=40000 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=1.888608
+prog=seq N=40000 M=40000 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=1.872478
+prog=seq N=40000 M=40000 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=1.871322
+prog=seq N=40000 M=40000 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=1.871524
+prog=seq N=40000 M=40000 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=1.872484
+prog=seq N=100000 M=100000 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=11.739710
+prog=seq N=100000 M=100000 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=12.059525
+prog=seq N=100000 M=100000 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=12.049948
+prog=seq N=100000 M=100000 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=11.957274
+prog=seq N=100000 M=100000 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=11.985355

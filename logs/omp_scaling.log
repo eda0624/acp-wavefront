@@ -1,0 +1,40 @@
+prog=omp_diag N=40000 M=40000 threads=1 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=1.855623
+prog=omp_diag N=40000 M=40000 threads=1 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=1.853293
+prog=omp_diag N=40000 M=40000 threads=1 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=1.851058
+prog=omp_diag N=40000 M=40000 threads=1 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=1.841613
+prog=omp_diag N=40000 M=40000 threads=1 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=1.843390
+prog=omp_tiled N=40000 M=40000 threads=1 T=512 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=2.058711
+prog=omp_tiled N=40000 M=40000 threads=1 T=512 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=2.068789
+prog=omp_tiled N=40000 M=40000 threads=1 T=512 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=2.071127
+prog=omp_tiled N=40000 M=40000 threads=1 T=512 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=2.071382
+prog=omp_tiled N=40000 M=40000 threads=1 T=512 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=2.069764
+prog=omp_diag N=40000 M=40000 threads=2 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=2.293033
+prog=omp_diag N=40000 M=40000 threads=2 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=2.317823
+prog=omp_diag N=40000 M=40000 threads=2 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=2.364406
+prog=omp_diag N=40000 M=40000 threads=2 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=2.405682
+prog=omp_diag N=40000 M=40000 threads=2 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=2.438459
+prog=omp_tiled N=40000 M=40000 threads=2 T=512 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=1.427985
+prog=omp_tiled N=40000 M=40000 threads=2 T=512 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=1.429438
+prog=omp_tiled N=40000 M=40000 threads=2 T=512 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=1.424543
+prog=omp_tiled N=40000 M=40000 threads=2 T=512 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=1.416985
+prog=omp_tiled N=40000 M=40000 threads=2 T=512 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=1.415721
+prog=omp_diag N=40000 M=40000 threads=4 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=3.524957
+prog=omp_diag N=40000 M=40000 threads=4 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=3.506461
+prog=omp_diag N=40000 M=40000 threads=4 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=3.505292
+prog=omp_diag N=40000 M=40000 threads=4 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=3.512520
+prog=omp_diag N=40000 M=40000 threads=4 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=3.517443
+prog=omp_tiled N=40000 M=40000 threads=4 T=512 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=0.979961
+prog=omp_tiled N=40000 M=40000 threads=4 T=512 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=0.993237
+prog=omp_tiled N=40000 M=40000 threads=4 T=512 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=0.992551
+prog=omp_tiled N=40000 M=40000 threads=4 T=512 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=0.990053
+prog=omp_tiled N=40000 M=40000 threads=4 T=512 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=0.991406
+prog=omp_diag N=40000 M=40000 threads=8 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=5.589061
+prog=omp_diag N=40000 M=40000 threads=8 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=5.593539
+prog=omp_diag N=40000 M=40000 threads=8 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=5.607067
+prog=omp_diag N=40000 M=40000 threads=8 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=5.602667
+prog=omp_diag N=40000 M=40000 threads=8 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=5.650901
+prog=omp_tiled N=40000 M=40000 threads=8 T=512 run=1 | best=83 i=37390 j=35443 checksum=1512590138 time=0.587545
+prog=omp_tiled N=40000 M=40000 threads=8 T=512 run=2 | best=83 i=37390 j=35443 checksum=1512590138 time=0.586301
+prog=omp_tiled N=40000 M=40000 threads=8 T=512 run=3 | best=83 i=37390 j=35443 checksum=1512590138 time=0.587204
+prog=omp_tiled N=40000 M=40000 threads=8 T=512 run=4 | best=83 i=37390 j=35443 checksum=1512590138 time=0.581127
+prog=omp_tiled N=40000 M=40000 threads=8 T=512 run=5 | best=83 i=37390 j=35443 checksum=1512590138 time=0.582814

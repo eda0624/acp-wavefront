@@ -1,0 +1,5 @@
+prog=launch run=1 | launches=100000 seconds_per_launch=0.000002504
+prog=launch run=2 | launches=100000 seconds_per_launch=0.000002589
+prog=launch run=3 | launches=100000 seconds_per_launch=0.000002458
+prog=launch run=4 | launches=100000 seconds_per_launch=0.000002680
+prog=launch run=5 | launches=100000 seconds_per_launch=0.000002442

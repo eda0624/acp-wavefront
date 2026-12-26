@@ -1,0 +1,5 @@
+prog=mpi N=100000 M=100000 P=4 Bh=32 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=5.821997
+prog=mpi N=100000 M=100000 P=4 Bh=32 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=5.782397
+prog=mpi N=100000 M=100000 P=4 Bh=32 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=5.777361
+prog=mpi N=100000 M=100000 P=4 Bh=32 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=5.781032
+prog=mpi N=100000 M=100000 P=4 Bh=32 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=5.778361

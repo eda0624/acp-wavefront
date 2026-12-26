@@ -1,0 +1,10 @@
+prog=omp_diag N=100000 M=100000 threads=8 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=16.284749
+prog=omp_diag N=100000 M=100000 threads=8 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=16.333377
+prog=omp_diag N=100000 M=100000 threads=8 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=16.394193
+prog=omp_diag N=100000 M=100000 threads=8 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=16.394412
+prog=omp_diag N=100000 M=100000 threads=8 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=16.313944
+prog=omp_tiled N=100000 M=100000 threads=8 T=512 run=1 | best=97 i=46054 j=72683 checksum=2066585079 time=3.547364
+prog=omp_tiled N=100000 M=100000 threads=8 T=512 run=2 | best=97 i=46054 j=72683 checksum=2066585079 time=3.542897
+prog=omp_tiled N=100000 M=100000 threads=8 T=512 run=3 | best=97 i=46054 j=72683 checksum=2066585079 time=3.507849
+prog=omp_tiled N=100000 M=100000 threads=8 T=512 run=4 | best=97 i=46054 j=72683 checksum=2066585079 time=3.528407
+prog=omp_tiled N=100000 M=100000 threads=8 T=512 run=5 | best=97 i=46054 j=72683 checksum=2066585079 time=3.537500

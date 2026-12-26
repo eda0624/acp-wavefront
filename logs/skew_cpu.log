@@ -1,0 +1,15 @@
+prog=seq_skew N=100000 M=100000 run=1 | best=4749 i=99986 j=89522 checksum=226998146 time=14.547545
+prog=seq_skew N=100000 M=100000 run=2 | best=4749 i=99986 j=89522 checksum=226998146 time=14.564496
+prog=seq_skew N=100000 M=100000 run=3 | best=4749 i=99986 j=89522 checksum=226998146 time=14.560468
+prog=seq_skew N=100000 M=100000 run=4 | best=4749 i=99986 j=89522 checksum=226998146 time=14.546807
+prog=seq_skew N=100000 M=100000 run=5 | best=4749 i=99986 j=89522 checksum=226998146 time=14.529432
+prog=omp_skew N=100000 M=100000 threads=8 T=1 run=1 | best=4749 i=99986 j=89522 checksum=226998146 time=24.642845
+prog=omp_skew N=100000 M=100000 threads=8 T=1 run=2 | best=4749 i=99986 j=89522 checksum=226998146 time=24.761257
+prog=omp_skew N=100000 M=100000 threads=8 T=1 run=3 | best=4749 i=99986 j=89522 checksum=226998146 time=24.880331
+prog=omp_skew N=100000 M=100000 threads=8 T=1 run=4 | best=4749 i=99986 j=89522 checksum=226998146 time=24.884811
+prog=omp_skew N=100000 M=100000 threads=8 T=1 run=5 | best=4749 i=99986 j=89522 checksum=226998146 time=23.977922
+prog=omp_skew N=100000 M=100000 threads=8 T=512 run=1 | best=4749 i=99986 j=89522 checksum=226998146 time=3.294809
+prog=omp_skew N=100000 M=100000 threads=8 T=512 run=2 | best=4749 i=99986 j=89522 checksum=226998146 time=3.295660
+prog=omp_skew N=100000 M=100000 threads=8 T=512 run=3 | best=4749 i=99986 j=89522 checksum=226998146 time=3.293792
+prog=omp_skew N=100000 M=100000 threads=8 T=512 run=4 | best=4749 i=99986 j=89522 checksum=226998146 time=3.273388
+prog=omp_skew N=100000 M=100000 threads=8 T=512 run=5 | best=4749 i=99986 j=89522 checksum=226998146 time=3.281155

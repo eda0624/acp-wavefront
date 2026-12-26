@@ -1,0 +1,11 @@
+date: Sat Dec 26 00:28:55 CET 2026
+Model name: Apple M2
+physical cores: 8
+logical cores: 8
+fast cores: 4
+memory: 8 GB
+kernel: Darwin 24.6.0 arm64
+power: AC Power
+compiler: gcc-16 (Homebrew GCC 16.2.0) 16.2.0
+flags: -O3 -mcpu=native -Wall -Wextra
+mpi: mpirun (Open MPI) 5.0.11

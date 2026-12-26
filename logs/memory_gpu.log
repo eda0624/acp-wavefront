@@ -1,0 +1,4 @@
+prog=cuda_naive N=100000 M=100000 gpu_memory_bytes=3000042
+prog=cuda_tiled N=100000 M=100000 gpu_memory_bytes=1016030
+prog=cuda_opt N=100000 M=100000 gpu_memory_bytes=1005334
+prog=cuda_skew N=100000 M=100000 gpu_memory_bytes=1811418
